@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hiệu ứng Matrix Thú Vị</title>
+    <style>
+      /* Đặt nền đen và ẩn thanh cuộn */
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: black;
+        overflow: hidden;
+      }
+      canvas {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="matrixCanvas"></canvas>
+
+    <script>
+      const canvas = document.getElementById("matrixCanvas");
+      const ctx = canvas.getContext("2d");
+
+      // Làm cho canvas tràn màn hình
+      canvas.height = window.innerHeight;
+      canvas.width = window.innerWidth;
+
+      // Các ký tự sẽ rơi xuống (bạn có thể thay đổi tùy thích)
+      const characters =
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789$+-*/=%'\"#&_(),.;:?!\\|{}<>[]^~";
+      const fontSize = 16;
+      const columns = canvas.width / fontSize;
+
+      // Mảng để lưu vị trí y của mỗi cột
+      const drops = [];
+      for (let x = 0; x < columns; x++) {
+        drops[x] = 1;
+      }
+
+      function draw() {
+        // Tạo hiệu ứng bóng mờ bằng cách vẽ hình chữ nhật đen nhạt đè lên
+        ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        ctx.fillStyle = "#0F0"; // Màu xanh đặc trưng của Matrix
+        ctx.font = fontSize + "px monospace";
+
+        for (let i = 0; i < drops.length; i++) {
+          // Chọn một ký tự ngẫu nhiên
+          const text = characters.charAt(
+            Math.floor(Math.random() * characters.length),
+          );
+          ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+          // Reset drop về đầu màn hình một cách ngẫu nhiên sau khi rơi xuống hết
+          if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+            drops[i] = 0;
+          }
+
+          drops[i]++;
+        }
+      }
+
+      // Chạy hàm draw liên tục sau mỗi 33ms (~30fps)
+      setInterval(draw, 33);
+
+      // Xử lý khi resize cửa sổ trình duyệt
+      window.addEventListener("resize", () => {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      });
+    </script>
+  </body>
+</html>
