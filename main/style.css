@@ -1,0 +1,129 @@
+@font-face {
+    font-family: 'heroxin';
+    src: url('fonts/HeroxinDemoRegular-BLwOl.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'raligo';
+    src: url('fonts/RaligodemoRegular-8OmV0.otf') format('opentype');
+    font-weight:normal;
+    font-style: normal;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* This ensures padding doesn't break your widths */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+.Introduction-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('img/bg.jpg') no-repeat center center fixed;
+    color: whitesmoke;
+    overflow: hidden;
+}
+.header{
+    display:flex;
+    flex-direction: column;
+    font-family:heroxin;
+    justify-content: center;
+    align-items: center;
+    width: 800px;
+    height: 60vh;
+    max-width: 1000px;
+    padding:60px 40px;
+    text-align: center;
+    margin: auto;
+    background: linear-gradient(120deg, rgba(255,255,255,0.1), rgba(0,0,0,0.1));
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 1.5em;
+}
+.separate-line{
+    width: 50%;
+    height:2px;
+    background: white;
+    margin: 40px 0;
+}
+
+.name{
+    color: #FFAA00;
+    font-family: raligo;
+    font-size: 1.5em;
+}
+.social-icons img {
+    transition: transform 0.3s ease;
+}
+.social-icons img:hover{
+    transform: scale(1.2);
+}
+.music-section{
+    font-family: heroxin;
+    font-size:  1.5em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    width: 100%;
+    min-height: 100vh;
+    background: url('img/bg2.jpg') no-repeat center center;
+    background-size: cover; 
+    color: navy;
+}
+.playlists{
+    margin-top: 20px;
+    display:flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+.separate-line-2 {
+    width: 50%;
+    height: 2px;
+    background: white;
+    margin: 20px 0;
+}
+.music-header{
+    margin: 40px auto;
+}
+.grid-container{
+    display: grid;
+    grid-template-rows: repeat(3, 172px);
+    grid-auto-columns: 300px;
+    grid-auto-flow: column;
+    gap: 10px;
+    justify-content: center;
+    width: 100%;
+    margin: auto;
+    padding: 10px;
+}
+.box-1 {
+    grid-row: span 2;
+}
+
+.box-2 {
+    grid-column: span 1;
+}
+
+.box-3 {
+    grid-row: span 2;
+}
+
+.box-5 {
+    grid-column: span 2;
+}
+.box-6{
+    grid-column: span 2;
+}
+.box-7{
+    grid-column: span 2;
+}
