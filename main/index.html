@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Dynamic Programming - Trò chơi bắn tàu</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+</head>
+<body>
+    <div class="fir">
+         <h1>Giải bài Trò chơi bắn tàu bằng thuật toán Dynamic Programming</h1>
+         <div class="sec">
+             <h2>Đề bài</h2>
+             <img src="debai.png" />
+         </div>
+        <div class="sec">
+            <h2>Ý tưởng</h2>
+            <p>
+                     Xét đoạn tàu [l,r].
+
+                <br>- Nếu dùng năng lượng R thì R ≥ max(d[l..r])
+
+                <br>- Penalty = Σ(R − d[i])
+                <br>     Chọn R = max(d[l..r] để tối thiểu.
+
+                <br>⇒ cost(l,r) = max(l,r)·len − sum(l,r)
+                <br>     Bài toán trở thành chia dãy tàu thành nhiều đoạn để tổng cost nhỏ nhất.
+
+            </p>
+        </div>
+        <div class="sec">
+            <h2>Tiền xử lý</h2>
+            <p>
+                     Prefix sum để lấy nhanh sum(l,r)
+
+                <br>     Tính trước max(l,r)
+                 
+                <br>     Từ đó suy ra cost(l,r)
+
+            </p>
+        </div>
+        <div class="sec">
+            <h2>Dynamic Programming</h2>
+            <p>
+                     dp[k][i] = cost nhỏ nhất
+
+                <br>- Đổi năng lượng k lần
+
+                <br>- Xử lý tới tàu i
+                <br>     Chuyển trạng thái:
+                <br>- dp[k][i] = min(dp[k−1][j] + cost(j+1,i))
+                <br>- Duyệt mọi j &lt; i.
+
+
+            </p>
+        </div>
+        <div class="sec">
+            <h2>Độ phức tạp thuật toán</h2>
+            <p>
+                     O(K · N²)
+            </p>
+        </div>
+        <div class="thi">
+            <h2>Code C++ (gợi ý)</h2>
+            <pre>
+                #include&lt;bits/stdc++.h&gt;
+                #define A 403
+                #define ll int
+                using namespace std;
+                ll a[A],c[A],d[A][A],b[A][A],cost[A][A];
+                int main(){
+                ll e,f,g,h,i,j;
+                cin>>e>>g;
+                for(f=1;f<=e;f++){
+                 cin>>a[f];
+                 c[f]=c[f-1]+a[f];
+                }
+                for(f=1;f<=e-1;f++){
+                 d[f][f+1]=max(a[f],a[f+1]);
+                }
+                for(f=1;f<=e;f++){
+                 for(h=f+2;h<=e;h++){
+                  d[f][h]=max(d[f][h-1],a[h]);
+                 }
+                }
+                for(f=1;f<=e;f++){
+                 for(h=f+1;h<=e;h++){
+                  cost[f][h]=d[f][h]*(h-f+1)-(c[h]-c[f-1]);
+                 }
+                }
+                for(f=3;f<=e;f++){
+                 b[1][f]=min(cost[1][f-1],cost[2][f]);
+                 i=f-1;
+                 j=f-2;
+                 while(i>1){
+                  b[1][f]=min(b[1][f],cost[1][j]+cost[i][f]);
+                  i--;
+                  j--;
+                  }
+                 }
+                if(g==1){
+                 cout&lt;&lt;b[1][e];
+                 return 0;
+                }
+                for(f=2;f&lt;=g;f++){
+                 for(h=f+2;h&lt;=e;h++){
+                  b[f][h]=cost[2][h];
+                  for(i=2;i&lt;=h-1;i++){
+                   b[f][h]=min(b[f][h],b[f-1][i]+cost[i+1][h]);
+                   }
+                  }
+                 }
+                cout&lt;&lt;b[g][e];
+                return 0;
+                }
+            </pre>
+        </div>
+            <div class="thi">
+                <h2>Kết quả nộp bài trên hệ thống</h2>
+                <p style="color: #0E6E5F;">AC trên hệ thống chấm bài</p>
+                <img src="ketqua.png" />
+        </div>
+    </div>
+</body>
+</html>

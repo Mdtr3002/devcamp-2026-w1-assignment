@@ -1,0 +1,41 @@
+﻿body {
+    font-family: 'Inter', sans-serif;
+    background: #1B3A64;
+    margin: 0;
+}
+
+.fir{
+    width: 1000px;
+    margin: auto;
+    padding: 10px;
+}
+h1 {
+    text-align: center;
+    color: #E8874A;
+}
+.sec {
+    background: #2A2D31;
+    color: white;
+    padding: 10px;
+    margin-tip: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.5);
+}
+img{
+    width: 100%;
+}
+pre{
+    background: white;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    white-space:pre;
+}
+.thi {
+    background: #2A2D31;
+    color: white;
+    padding: 10px;
+    margin-tip: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.5);
+}
