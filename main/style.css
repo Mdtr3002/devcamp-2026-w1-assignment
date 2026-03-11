@@ -1,0 +1,102 @@
+body {
+    font-family: 'DT Phudu Black Regular', sans-serif;
+    line-height: normal;
+    color: #333333;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 40px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border-top: 10px solid #004481;
+    border-radius: 5px;
+}
+
+header .header-content {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 25px;
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 100px; 
+    height: auto;
+    filter: drop-shadow(2px 2px 5px rgba(0,0,0,0.1));
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #004481;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.header-text p {
+    margin: 3px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #004481;
+    padding: 8px 15px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    border-radius: 3px;
+}
+
+.item {
+    margin-bottom: 20px;
+}
+
+.item h3 {
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 5px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 3px;
+}
+
+ul {
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+ul li {
+    margin-bottom: 6px;
+    position: relative;
+    list-style-type: none; 
+}
+
+ul li::before {
+    content: "•";
+    color: #004481;
+    font-weight: bold;
+    display: inline-block; 
+    width: 1em;
+    margin-left: -1em;
+}
+
+@media (max-width: 600px) {
+    header .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .header-text {
+        text-align: center;
+    }
+}
