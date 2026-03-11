@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinni Vu | Portfolio</title>
+    
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --text-color: #e0e0e0;
+            --accent-color: #FFBF00; /* Màu vàng hổ phách đặc trưng */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background-color: var(--card-bg);
+            padding: 40px 0;
+            text-align: center;
+            border-bottom: 3px solid var(--accent-color);
+        }
+
+        header h1 {
+            margin: 0;
+            color: var(--accent-color);
+            font-size: 2.5rem;
+        }
+
+        main {
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 20px 30px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            color: var(--accent-color);
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+
+        ul {
+            list-style-type: square;
+            color: #ccc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Vũ Quang Vinh</h1>
+            <p>Computer Science Student @ HCMUT</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Về bản thân</h2>
+            <p>Xin chào! Mình là sinh viên năm nhất ngành Khoa học Máy tính. Mình yêu thích <strong>Artificial Intelligence</strong> và <strong>Deep Learning</strong>. Hiện tại, mình đang tập trung xây dựng nền tảng vững chắc với C++ và bắt đầu khám phá các công nghệ mới mỗi ngày.</p>
+        </section>
+
+        <section class="card">
+            <h2>Kỹ năng & Sở thích</h2>
+            <ul>
+                <li><strong>Programming:</strong> C++, Python, HTML/CSS</li>
+                <li><strong>Tech Focus:</strong> AI, Deep Learning Models</li>
+                <li><strong>Sport:</strong> Cầu lông</li>
+                <li><strong>Gaming:</strong> Valorant</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Hoạt động ngoại khóa</h2>
+            <p>Tham gia chiến dịch <strong>Xuân Tình Nguyện 2026</strong>. Đây là một trải nghiệm tuyệt vời giúp mình rèn luyện kỹ năng mềm và đóng góp cho cộng đồng sau những giờ học căng thẳng với Calculus và Physics.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Vinni Vu. Crafted for DevCamp.</p>
+    </footer>
+</body>
+</html>
