@@ -1,0 +1,204 @@
+<!DOCTYPE HTML>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <link href="websystems.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container-title">
+            <div class="home-icon">
+                <img alt="home_icon" src="./images/home_logo.png" onclick="location.href='index.html'">
+            </div>
+            <div class="title">
+                My Portfolio
+            </div>
+        </div>
+        <div class="container-body">
+            <section class="sidebar">
+                <ul>
+                    <button onclick="location.href='past.html'">Past</button>
+                    <button onclick="location.href='future.html'">Future</button>
+                    <button class="on-page" onclick="location.href='comments.html'">Comments</button>
+                </ul>
+            </section>
+            <div class="main-content">
+                <div class="content-title">
+                    How I structure my Portfolio!
+                </div>
+                <div class="content-body">
+                    <h2>I. Portfolio's Structure</h2>
+                    <table>
+                        <thead>
+                            <th>No.</th>
+                            <th>Filename</th>
+                            <th>Extension</th>
+                            <th>Description</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>index</td>
+                                <td>.html</td>
+                                <td>Introductory page, accessed via clicking on the Home-icon on the Top-left of any page.</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>past</td>
+                                <td>.html</td>
+                                <td>Displays past achievements that mattered the most to me.</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>future</td>
+                                <td>.html</td>
+                                <td>Lists my future aspirations, defining my ideals.</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>comments</td>
+                                <td>.html</td>
+                                <td>Thoroughly describes the overall structure, components that constitute my web-page.</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>websystems</td>
+                                <td>.css</td>
+                                <td>Contains all of the unique Cascading-Style properties that make the entire strucuture of the web-page visually appealing.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2 id="abstract">II. The General Layout</h2>
+                    <p>Personally, I find listing the abstraction to be a lot more convenient and would save me a lot of time later on, when I enumerate each individual html pages.
+                         This effectively means that I will be describing the commonalities in the structure and layout of all of the HTML pages.</p>
+                    <p>Here, I would like you to take a close look at the demarcations I have drawn, with diagonal corners effectively marking their respective domains.</p>
+                    <img class="comment-img-display" alt="overall-display" src="./images/struct1.png">
+                    <p id="one">1. This is the base, vertical structure that constitutes all of my web-pages, with components including:
+                        <ul>
+                            <li>container-title ("div" tag used): Contains <span class="highlight">"home-icon"</span> and <span class="highlight">"title"</span> div-classes.</li>
+                            <li>container-body ("div" tag used): Contains <span class="highlight">"sidebar"</span> and <span class="highlight">"main-content"</span> div-classes.</li>
+                            <li>Footer ("footer" tag used): Serves to copyright claim the website for legal purposes.</li>
+                        </ul>
+                    </p>
+                    <img class="comment-img-display" alt="overall-display" src="./images/struct2.png">
+                    <p id="two">2. This is the base, horizontal structure that constitutes all of my web-pages, with components including:
+                        <ul>
+                            <li>home-icon ("div" tag used): Upon click, <span class="highlight">redirects the user</span> to index.html. This is done via "on-click" html property.</li>
+                            <li>title ("div" tag used): Displays "My Portfolio", the primary topic of this website.</li>
+                            <li>sidebar ("section" tag used): Contains <span class="highlight">3 smaller, interactive buttons</span> that redirect to "past.html", "future.html" and "comments.html", respectively.
+                                Again, achieved via "on-click".</li>
+                            <li>main-content ("div" tag used): Contains a <span class="highlight">content title</span> and the page's <span class="highlight">primary content</span>.</li>
+                        </ul>
+                    </p>
+                    <p>3. Keep in mind that:
+                        <ul>
+                            <li>One, the <span class="highlight">base structure applies consistently</span> to all HTML pages (index, past, future, comments).</li>
+                            <li>Two, the horizontal page structure (<a href="#two">See 2.</a>) is <span class="highlight">a child component</span> of the vertical structure (<a href="#one">See 1.</a>)</li>
+                            <li>Three, "footer" itself <span class="highlight">does not</span> possess any child elements, hence not enumerated on 2. </li>
+                        </ul>
+                    </p>
+
+                    <h2 id="index">III. index.html</h2>
+                    <p>👉 Adhere to the abstraction (<a href="#abstract">See II.</a>)</p>
+                    <img class="comment-img-display" alt="index-display" src="./images/index.png">
+                    <p>The main content of the page is structured as follows:
+                        <ul>
+                            <li>A "content-title" div-class that displays the title of the content, which is "About Myself!".</li>
+                            <li>A "content-body" div-class that displays the description of the introduction.</li>
+                        </ul>   
+                    </p>
+                    <p>About CSS:</p>
+                    <p>Notice that the <span class="highlight">flex display</span> is that of <span class="highlight">"column"</span>, with neat spacings between the <span class="highlight">"content-title"</span> and <span class="highlight">"content-body"</span>. The latter is done by dynamically applying
+                        <span class="highlight">"margin"</span> for outer spacings and <span class="highlight">"padding"</span> for inner spacings. Very simple!
+                    </p>
+
+                    <h2 id="past">IV. past.html</h2>
+                    <p>👉 Adhere to the abstraction (<a href="#abstract">See II.</a>)</p>
+                    <img class="comment-img-display" alt="past-display" src="./images/past.png">
+                    <p>The main content of the page is structured as follows:
+                        <ul>
+                            <li>A "content-title" div-class that displays the title of the content, which is "My Upbringing!".</li>
+                            <li>A "content-body" div-class that displays my past achievements in the form of a list!</li>
+                            <li>A "past-container-list" div-class that <span class="highlight">captures the vertical layout</span> of the list.</li>
+                        </ul>   
+                    </p>
+                    <p>About CSS:</p>
+                    <p>Again, notice that <span class="highlight">"the flex display"</span> is that of <span class="highlight">"column"</span>, with the same spacings between the <span class="highlight">"content-title"</span> and <span class="highlight">"content-body"</span> as <span class="highlight">"index.html"</span> (<a href="#index">See III.</a>). Moreover,
+                        certain CSS properties such as "padding", "margin", "border" have enabled the list to be visually compact! The star here is <span class="highlight">"border"</span>, which allows you to see the
+                        rectangular blocks (<span class="highlight">"list-grp-item"</span> div-class) in the list. 
+                    </p>
+
+                    <h2 id="future">V. future.html</h2>
+                    <p>👉 Adhere to the abstraction (<a href="#abstract">See II.</a>)</p>
+                    <img class="comment-img-display" alt="future-display" src="./images/future.png">
+                    <p>The main content of the page is structured as follows:
+                        <ul>
+                            <li>A "content-title" div-class that displays the title of the content, which is "My Future Prospects!".</li>
+                            <li>A "content-body" div-class that displays my career prospects with visualisation.</li>
+                            <li>A "future-container-list" div-class that <span class="highlight">captures the horizontal layout</span> of the list.</li>
+                        </ul>   
+                    </p>
+                    <p>About CSS:</p>
+                    <p>Here, notice that the <span class="highlight">flex display</span> is <span class="highlight">row</span> instead of column, with the conventional spacings intact. You can notice that I, in fact, am using the same
+                        rectangular list-type as <span class="highlight">"past.html"</span> (<a href="#past">See IV.</a>), with the difference here is that <span class="highlight">"list-grp-item"</span> is enumerated <span class="highlight">once</span> for each of the corresponding images.
+                    </p>
+                    <p>The disparity we have encountered so far also lies at <span class="highlight">images</span>. Here, while implicitly accessed via <span class="highlight">"image-container"</span> class, each of the images are 
+                        re-scaled thanks to <span class="highlight">"scale"</span> CSS property! 
+                    </p>
+
+                    <h2 id="comm">VI. comments.html</h2>
+                    <p>👉 Adhere to the abstraction (<a href="#abstract">See II.</a>)</p>
+                    <img class="comment-img-display" alt="comments-display" src="./images/comments.png">
+                    <p>The main content of the page is structured as follows:
+                        <ul>
+                            <li>A "content-title" div-class that displays the title of the content, which is "How I structure my Portfolio!".</li>
+                            <li>A "content-body" div-class that displays the description of the entire website.</li>
+                        </ul>   
+                    </p>
+                    <p>About CSS:</p>
+                    <p>Once again, we are back to the classic <span class="highlight">"content-title"</span> and <span class="highlight">"content-body"</span> <span class="highlight">flex-display</span> combo with proper <span class="highlight">column</span> spacings similar to "index.html" (<a href="#index">See III.</a>). Here lies a bunch of comments
+                        on the structure of the entire web-page system, with display options utilized such as one from one of the precedent web-pages: images.
+                    </p>
+                    <p>In this particular web-page, we observe the use of a <span class="highlight">"table"</span> tag with funky CSS border colorings via <span class="highlight">"border"</span> parameter modifications. The interior has <span class="highlight">"10px solid black"</span>
+                        parameters installed, the exterior with <span class="highlight">"15px dashed cyan"</span>. Respectively, these delineate <span class="highlight">black solid lines</span> that demarcate the table cells and <span class="highlight">a cyan dashed line</span> that encaptures
+                        the whole table.
+                    </p>
+                    <p>Oh! I would like to also honarably mention the ubiquitous use of the <span class="highlight">"span"</span> class, with red colorings and dot emphasis, to highlight important information such as <span class="highlight">this one!</span></p>
+                    <p>Lastly, some handy <span class="highlight">navigatory anchors</span> ("a" tags with a touch of "smooth" scroll-handling in CSS) have also been utilized for steadfast referencing throughout "comments.html"! (<a href="#comm">See here!</a>)</p>
+                    <h2>VI. Graphic design</h2>
+                    <p>Besides the abstraction mentioned in "The General Layout" (<a href="#abstract">See II.</a>), there are a couple of noticable features:
+                        <ul>
+                            <li>✍️ <span class="highlight">Primary font used:</span> Times New Roman, serif</li>
+                            <li>✍️ <span class="highlight">Secondary fonts used:</span> Arial, Helvetica and sans-serif for <span class="highlight">"past-container-list"</span> and <span class="highlight">"future-container-list"</span>; Arial, serif for <span class="highlight">"footer"</span></li>
+                            <li>🌟 <span class="highlight">Special typography:</span> Small-caps CSS parameter for <span class="highlight">"font"</span> property that displays texts on the uppercase-format (but does not always imply uppercase, lol) at all times!</li>
+                            <li>🎨 <span class="highlight">Color:</span> The web-pages generally <span class="highlight">do not follow</span> a distinctive color-pallete. This is a custom-design made by yours truly, encapturing the essence of light,
+                                serene colorings that fit perfectly for <span class="highlight">minimalist builds</span> (a combination of blue, cyan, puff, almond, details are on "websystems.css").
+                            </li>
+                            <li>👆 <span class="highlight">Interactivity:</span> The home-icon and three navigatory buttons (<a href="#abstract">See II.</a>) are, if you have yet to notice, interactive! This can be easily done by
+                                utilizing <span class="highlight">"hover"</span> add-on on any given class ("home-icon" and "button" in this case), combined with the use of transition to ease the effects, enabling
+                                these components to be a lot more engaging! The home-icon blurring whenever hovered is a feature inherited from the <span class="highlight">"opacity"</span> property; for the buttons, their
+                                locations are slightly shifted to the vertical Y-axis via <span class="highlight">"translate"</span> property, plus a touch of light recoloring as well.
+                            </li>
+                        </ul>
+                    </p>
+
+                    <h2>VII. Extra</h2>
+                    <p>👉 <span class="highlight">"alt" tag</span> enumerations are worth mentioning as well. There are multiple use-cases across <span class="highlight">2 web-pages</span> - "past.html" and this, "comments.html" - that serve
+                        to display job-prospect images (front-end developer; data analyst; AI engineer) and screen captures that compliment the web-page's design. This is especially
+                        useful for static-image errors that may occur and users <span class="highlight">need to rely on "alt"s</span> to grasp the context.
+                    </p>
+                    <p> 📲 <span class="highlight">"list-grp-item"</span> inherits <span class="highlight">"flex-wrap: wrap"</span> from the "future-container-list" in "future.html". This effectively allows the <span class="highlight">horizontal-list</span> display (<a href="#future">See V.</a>)
+                        to shift gradually into a <span class="highlight">vertical-list</span> one (<a href="#past">See IV.</a>), corresponding to device constraints.
+                    </p>
+                    <img class="comment-img-display" alt="flex-display" src="./images/flex-wrap.png">
+                </div>
+            </div>
+        </div>
+    </body>
+    <footer>
+        <p>This web-page is designed specifically for the Website assignment, affiliated with Web Systems 1 coursework from UTS Sydney's Faculty of Engineer and Information Technology.</p>
+        <p>Copyright © 2025 Yoshio Nomura/UTS Sydney. All Rights Reserved.</p>
+    </footer>
+</html>
