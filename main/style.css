@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    color: #222;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.col-left img {
+    width: 250px;
+    border-radius: 8px;
+}
+
+.col-right {
+    flex: 1;
+}
+
+h3 {
+    color: #1a1a2e;
+}
+
+div {
+    margin-top: 16px;
+}
+
+ol, ul {
+    margin-left: 20px;
+    line-height: 1.8;
+}
+
+footer {
+    margin-top: 24px;
+    border-top: 1px solid #ccc;
+    padding-top: 12px;
+}
