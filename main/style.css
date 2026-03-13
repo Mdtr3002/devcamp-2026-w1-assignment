@@ -84,13 +84,13 @@ h1{
 .chapter{
     display: flex;
     flex-direction: column;
-    align-items: center; /* Đưa video và chữ bên trong vào giữa */
-    text-align: center;  /* Căn giữa dòng chữ */
+    align-items: center;
+    text-align: center; 
     width: 100%;
-    max-width: 800px;    /* Giới hạn độ rộng để video không bị quá to */
+    max-width: 800px; 
     margin-bottom: 50px;
-    background-color: rgba(255, 255, 255, 0.45); /* Độ trong suốt vừa phải */
-    backdrop-filter: blur(12px);                /* Làm mờ nền phía sau */
+    background-color: rgba(255, 255, 255, 0.45); 
+    backdrop-filter: blur(12px);  
     -webkit-backdrop-filter: blur(12px);
     
     padding: 30px;
