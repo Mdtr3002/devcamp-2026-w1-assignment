@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #111827;
+  color: #f9fafb;
+  line-height: 1.6;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background: linear-gradient(135deg, #1f2937, #7c2d12, #991b1b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+}
+
+.tag {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: 72px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 22px;
+  color: #e5e7eb;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #f59e0b;
+  color: #111827;
+  font-weight: bold;
+  padding: 14px 28px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #fbbf24;
+  transform: translateY(-2px);
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 50px auto;
+}
+
+.card {
+  background: #1f2937;
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.card h2 {
+  font-size: 30px;
+  margin-bottom: 18px;
+  color: #fbbf24;
+}
+
+.card p {
+  font-size: 17px;
+  color: #e5e7eb;
+  margin-bottom: 14px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.info-box {
+  background: #374151;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.info-box h3 {
+  color: #fbbf24;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.info-box p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.reasons {
+  padding-left: 20px;
+}
+
+.reasons li {
+  margin-bottom: 12px;
+  font-size: 17px;
+  color: #e5e7eb;
+}
+
+.quote-section blockquote {
+  font-size: 20px;
+  font-style: italic;
+  color: #fde68a;
+  border-left: 4px solid #f59e0b;
+  padding-left: 18px;
+}
+
+.footer {
+  text-align: center;
+  padding: 24px;
+  background: #0f172a;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .card h2 {
+    font-size: 24px;
+  }
+}
