@@ -1,0 +1,48 @@
+.pic-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding: 40px;
+}
+
+.pic-item {
+  overflow: auto;
+  border-radius: 12px;
+}
+
+.pic-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+  display: block;
+}
+
+.pic-card {
+  background: #fff5ee;
+  border-radius: 10px;
+  overflow: auto;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease;
+}
+
+.pic-card:hover {
+  transform: translateY(-10px);
+}
+
+.pic-info {
+  padding: 20px;
+}
+
+.pic-info h3 {
+  margin-top: 0;
+  color: #d35400;
+  font-family: "Playfair Display", serif;
+}
+
+.pic-info p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+  text-align: justify;
+}
