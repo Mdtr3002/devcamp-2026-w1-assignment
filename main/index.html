@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSA – Cấu trúc dữ liệu & Giải thuật</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+
+  <div class="noise"></div>
+
+  <!-- cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">DSA<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Tổng quan</a></li>
+      <li><a href="#topics">Chủ đề</a></li>
+      <li><a href="#roadmap">Lộ trình</a></li>
+      <li><a href="#why">Tại sao học?</a></li>
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('topics').scrollIntoView({behavior:'smooth'})">Bắt đầu →</button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Môn học nền tảng</div>
+      <h1 class="hero-title">
+        <span class="line" data-text="Cấu trúc">Cấu trúc</span>
+        <span class="line accent-line" data-text="Dữ liệu &">Dữ liệu &</span>
+        <span class="line" data-text="Giải thuật">Giải thuật</span>
+      </h1>
+      <p class="hero-sub">
+        Nền tảng của mọi kỹ sư phần mềm. Hiểu cách máy tính<br/>
+        lưu trữ, tổ chức và xử lý thông tin một cách hiệu quả.
+      </p>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="12">0</span><span class="stat-label">Chủ đề chính</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="50">0</span><span class="stat-label">Thuật toán</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="200">0</span><span class="stat-label">Bài tập</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="binary-rain" id="binaryRain"></div>
+      <div class="floating-card card-1">
+        <code>O(log n)</code>
+        <span>Binary Search</span>
+      </div>
+      <div class="floating-card card-2">
+        <code>O(n²)</code>
+        <span>Bubble Sort</span>
+      </div>
+      <div class="floating-card card-3">
+        <code>O(n log n)</code>
+        <span>Merge Sort</span>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+  <section class="topics" id="topics">
+    <div class="section-header">
+      <p class="section-tag">// 01. CHỦ ĐỀ</p>
+      <h2 class="section-title">Các cấu trúc dữ liệu<br/><em>cơ bản</em></h2>
+    </div>
+    <div class="topics-grid">
+
+      <div class="topic-card" data-index="0">
+        <div class="topic-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="10" width="36" height="8" rx="2" stroke="currentColor" stroke-width="2"/>
+            <rect x="6" y="22" width="36" height="8" rx="2" stroke="currentColor" stroke-width="2"/>
+            <rect x="6" y="34" width="36" height="8" rx="2" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="topic-num">01</div>
+        <h3>Array & String</h3>
+        <p>Cấu trúc tuyến tính cơ bản nhất. Lưu trữ phần tử theo chỉ số, truy cập O(1). Nền tảng của mọi cấu trúc khác.</p>
+        <div class="topic-tags"><span>Static</span><span>Dynamic</span><span>2D Array</span></div>
+        <div class="topic-complexity">
+          <span>Access: <code>O(1)</code></span>
+          <span>Search: <code>O(n)</code></span>
+        </div>
+      </div>
+
+      <div class="topic-card" data-index="1">
+        <div class="topic-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="24" r="5" stroke="currentColor" stroke-width="2"/>
+            <circle cx="36" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+            <circle cx="36" cy="36" r="5" stroke="currentColor" stroke-width="2"/>
+            <line x1="17" y1="22" x2="31" y2="14" stroke="currentColor" stroke-width="2"/>
+            <line x1="17" y1="26" x2="31" y2="34" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="topic-num">02</div>
+        <h3>Linked List</h3>
+        <p>Danh sách liên kết với các node kết nối nhau bằng con trỏ. Chèn/xóa hiệu quả nhưng truy cập tuần tự.</p>
+        <div class="topic-tags"><span>Singly</span><span>Doubly</span><span>Circular</span></div>
+        <div class="topic-complexity">
+          <span>Insert: <code>O(1)</code></span>
+          <span>Search: <code>O(n)</code></span>
+        </div>
+      </div>
+
+      <div class="topic-card" data-index="2">
+        <div class="topic-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="28" width="32" height="8" rx="2" stroke="currentColor" stroke-width="2"/>
+            <rect x="12" y="20" width="24" height="8" rx="0" stroke="currentColor" stroke-width="2"/>
+            <rect x="16" y="12" width="16" height="8" rx="0" stroke="currentColor" stroke-width="2"/>
+            <line x1="24" y1="36" x2="24" y2="40" stroke="currentColor" stroke-width="2"/>
+            <line x1="20" y1="40" x2="28" y2="40" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="topic-num">03</div>
+        <h3>Stack</h3>
+        <p>Ngăn xếp hoạt động theo nguyên tắc LIFO. Ứng dụng: quản lý lời gọi hàm, kiểm tra dấu ngoặc, undo/redo.</p>
+        <div class="topic-tags"><span>LIFO</span><span>Push/Pop</span><span>DFS</span></div>
+        <div class="topic-complexity">
+          <span>Push/Pop: <code>O(1)</code></span>
+          <span>Peek: <code>O(1)</code></span>
+        </div>
+      </div>
+
+      <div class="topic-card" data-index="3">
+        <div class="topic-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="18" width="40" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+            <line x1="14" y1="18" x2="14" y2="30" stroke="currentColor" stroke-width="2"/>
+            <line x1="24" y1="18" x2="24" y2="30" stroke="currentColor" stroke-width="2"/>
+            <line x1="34" y1="18" x2="34" y2="30" stroke="currentColor" stroke-width="2"/>
+            <polyline points="8,14 8,10 40,10 40,14" stroke="currentColor" stroke-width="2" fill="none"/>
+            <polyline points="8,34 8,38 40,38 40,34" stroke="currentColor" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+        <div class="topic-num">04</div>
+        <h3>Queue</h3>
+        <p>Hàng đợi hoạt động theo nguyên tắc FIFO. Ứng dụng: BFS, hệ thống hàng đợi, xử lý tác vụ bất đồng bộ.</p>
+        <div class="topic-tags"><span>FIFO</span><span>Deque</span><span>BFS</span></div>
+        <div class="topic-complexity">
+          <span>Enqueue: <code>O(1)</code></span>
+          <span>Dequeue: <code>O(1)</code></span>
+        </div>
+      </div>
+
+      <div class="topic-card" data-index="4">
+        <div class="topic-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="8" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="24" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="36" cy="24" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="6" cy="40" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="18" cy="40" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="30" cy="40" r="4" stroke="currentColor" stroke-width="2"/>
+            <line x1="21" y1="11" x2="15" y2="21" stroke="currentColor" stroke-width="2"/>
+            <line x1="27" y1="11" x2="33" y2="21" stroke="currentColor" stroke-width="2"/>
+            <line x1="10" y1="27" x2="8" y2="37" stroke="currentColor" stroke-width="2"/>
+            <line x1="14" y1="27" x2="16" y2="37" stroke="currentColor" stroke-width="2"/>
+            <line x1="34" y1="27" x2="32" y2="37" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="topic-num">05</div>
+        <h3>Tree</h3>
+        <p>Cây nhị phân, BST, AVL, Red-Black Tree. Cấu trúc phân cấp với nhiều ứng dụng trong hệ thống file, cơ sở dữ liệu.</p>
+        <div class="topic-tags"><span>BST</span><span>AVL</span><span>Heap</span></div>
+        <div class="topic-complexity">
+          <span>Search: <code>O(log n)</code></span>
+          <span>Insert: <code>O(log n)</code></span>
+        </div>
+      </div>
+
+      <div class="topic-card" data-index="5">
+        <div class="topic-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="8" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="8" cy="32" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="40" cy="32" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="24" cy="42" r="4" stroke="currentColor" stroke-width="2"/>
+            <line x1="21" y1="11" x2="10" y2="29" stroke="currentColor" stroke-width="2"/>
+            <line x1="27" y1="11" x2="38" y2="29" stroke="currentColor" stroke-width="2"/>
+            <line x1="11" y1="35" x2="21" y2="39" stroke="currentColor" stroke-width="2"/>
+            <line x1="37" y1="35" x2="27" y2="39" stroke="currentColor" stroke-width="2"/>
+            <line x1="12" y1="32" x2="36" y2="32" stroke="currentColor" stroke-width="2" stroke-dasharray="4 2"/>
+          </svg>
+        </div>
+        <div class="topic-num">06</div>
+        <h3>Graph</h3>
+        <p>Đồ thị với đỉnh và cạnh. Biểu diễn mối quan hệ phức tạp. DFS, BFS, Dijkstra, Bellman-Ford, Floyd-Warshall.</p>
+        <div class="topic-tags"><span>BFS</span><span>DFS</span><span>Dijkstra</span></div>
+        <div class="topic-complexity">
+          <span>BFS/DFS: <code>O(V+E)</code></span>
+          <span>Dijkstra: <code>O(E log V)</code></span>
+        </div>
+      </div>
+
+      <div class="topic-card" data-index="6">
+        <div class="topic-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="6" width="36" height="36" rx="2" stroke="currentColor" stroke-width="2"/>
+            <line x1="6" y1="18" x2="42" y2="18" stroke="currentColor" stroke-width="2"/>
+            <line x1="6" y1="30" x2="42" y2="30" stroke="currentColor" stroke-width="2"/>
+            <line x1="18" y1="6" x2="18" y2="42" stroke="currentColor" stroke-width="2"/>
+            <line x1="30" y1="6" x2="30" y2="42" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="topic-num">07</div>
+        <h3>Hash Table</h3>
+        <p>Bảng băm với hàm hash để ánh xạ key → value. Tra cứu O(1) trung bình. Xử lý collision bằng chaining hoặc probing.</p>
+        <div class="topic-tags"><span>HashMap</span><span>HashSet</span><span>Collision</span></div>
+        <div class="topic-complexity">
+          <span>Get/Set: <code>O(1)</code></span>
+          <span>Worst: <code>O(n)</code></span>
+        </div>
+      </div>
+
+      <div class="topic-card" data-index="7">
+        <div class="topic-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polyline points="6,38 12,20 20,28 28,12 36,22 42,10" stroke="currentColor" stroke-width="2" fill="none"/>
+            <circle cx="6" cy="38" r="2" fill="currentColor"/>
+            <circle cx="12" cy="20" r="2" fill="currentColor"/>
+            <circle cx="20" cy="28" r="2" fill="currentColor"/>
+            <circle cx="28" cy="12" r="2" fill="currentColor"/>
+            <circle cx="36" cy="22" r="2" fill="currentColor"/>
+            <circle cx="42" cy="10" r="2" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="topic-num">08</div>
+        <h3>Sorting Algorithms</h3>
+        <p>Bubble, Selection, Insertion, Merge, Quick, Heap Sort. Phân tích độ phức tạp và lựa chọn thuật toán phù hợp.</p>
+        <div class="topic-tags"><span>Merge Sort</span><span>Quick Sort</span><span>Heap Sort</span></div>
+        <div class="topic-complexity">
+          <span>Best: <code>O(n log n)</code></span>
+          <span>Worst: <code>O(n²)</code></span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+  <section class="algorithms" id="algorithms">
+    <div class="algo-bg"></div>
+    <div class="section-header light">
+      <p class="section-tag">// 02. GIẢI THUẬT</p>
+      <h2 class="section-title">Các kỹ thuật<br/><em>giải thuật</em></h2>
+    </div>
+    <div class="algo-grid">
+      <div class="algo-card">
+        <div class="algo-icon">🔍</div>
+        <h3>Binary Search</h3>
+        <p>Tìm kiếm nhị phân trên mảng đã sắp xếp. Giảm không gian tìm kiếm một nửa sau mỗi bước.</p>
+        <div class="algo-badge">O(log n)</div>
+      </div>
+      <div class="algo-card">
+        <div class="algo-icon">🔄</div>
+        <h3>Two Pointers</h3>
+        <p>Dùng hai con trỏ di chuyển để giải các bài toán mảng và chuỗi với O(n) thay vì O(n²).</p>
+        <div class="algo-badge">O(n)</div>
+      </div>
+      <div class="algo-card">
+        <div class="algo-icon">🪟</div>
+        <h3>Sliding Window</h3>
+        <p>Cửa sổ trượt để xử lý mảng con liên tiếp. Tối ưu hóa cho subarray và substring problems.</p>
+        <div class="algo-badge">O(n)</div>
+      </div>
+      <div class="algo-card">
+        <div class="algo-icon">🧩</div>
+        <h3>Dynamic Programming</h3>
+        <p>Chia bài toán thành bài toán con, lưu kết quả tránh tính lại. Memoization và tabulation.</p>
+        <div class="algo-badge">O(n·m)</div>
+      </div>
+      <div class="algo-card">
+        <div class="algo-icon">🌳</div>
+        <h3>Backtracking</h3>
+        <p>Thử từng khả năng và quay lui khi gặp bế tắc. Dùng cho N-Queens, Sudoku, permutations.</p>
+        <div class="algo-badge">O(n!)</div>
+      </div>
+      <div class="algo-card">
+        <div class="algo-icon">✂️</div>
+        <h3>Divide & Conquer</h3>
+        <p>Chia nhỏ bài toán, giải từng phần rồi hợp nhất. Nền tảng của Merge Sort, Quick Sort.</p>
+        <div class="algo-badge">O(n log n)</div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="roadmap" id="roadmap">
+    <div class="section-header">
+      <p class="section-tag">// 03. LỘ TRÌNH</p>
+      <h2 class="section-title">Học DSA<br/><em>như thế nào?</em></h2>
+    </div>
+    <div class="roadmap-container">
+      <div class="roadmap-line"></div>
+      <div class="roadmap-steps">
+
+        <div class="roadmap-step left">
+          <div class="step-content">
+            <div class="step-phase">Giai đoạn 1 · 2–3 tuần</div>
+            <h3>Nền tảng</h3>
+            <ul>
+              <li>Ký hiệu Big-O Notation</li>
+              <li>Array, String cơ bản</li>
+              <li>Stack và Queue</li>
+              <li>Linked List đơn và đôi</li>
+            </ul>
+          </div>
+          <div class="step-dot">1</div>
+        </div>
+
+        <div class="roadmap-step right">
+          <div class="step-dot">2</div>
+          <div class="step-content">
+            <div class="step-phase">Giai đoạn 2 · 3–4 tuần</div>
+            <h3>Nâng cao</h3>
+            <ul>
+              <li>Tree: BST, Trie, Heap</li>
+              <li>Hash Table & Hash Map</li>
+              <li>Sorting Algorithms</li>
+              <li>Binary Search</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="roadmap-step left">
+          <div class="step-content">
+            <div class="step-phase">Giai đoạn 3 · 4–6 tuần</div>
+            <h3>Thuật toán</h3>
+            <ul>
+              <li>Graph: BFS, DFS</li>
+              <li>Dynamic Programming</li>
+              <li>Backtracking</li>
+              <li>Greedy Algorithm</li>
+            </ul>
+          </div>
+          <div class="step-dot">3</div>
+        </div>
+
+        <div class="roadmap-step right">
+          <div class="step-dot">4</div>
+          <div class="step-content">
+            <div class="step-phase">Giai đoạn 4 · Liên tục</div>
+            <h3>Luyện tập</h3>
+            <ul>
+              <li>LeetCode 150 problems</li>
+              <li>Mock interview</li>
+              <li>Contest & Competition</li>
+              <li>System Design cơ bản</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="why" id="why">
+    <div class="why-inner">
+      <div class="section-header">
+        <p class="section-tag">// 04. TẠI SAO</p>
+        <h2 class="section-title">Tại sao DSA<br/><em>quan trọng?</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-num">01</div>
+          <h3>Interview tại Big Tech</h3>
+          <p>Google, Meta, Amazon, Microsoft đều test DSA trong vòng phỏng vấn kỹ thuật. Đây là yêu cầu bắt buộc.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">02</div>
+          <h3>Viết code hiệu quả</h3>
+          <p>Hiểu độ phức tạp giúp bạn lựa chọn cấu trúc dữ liệu phù hợp, tối ưu performance ứng dụng thực tế.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">03</div>
+          <h3>Tư duy lập trình</h3>
+          <p>Luyện tập khả năng phân tích, chia nhỏ vấn đề phức tạp. Kỹ năng quan trọng nhất của kỹ sư giỏi.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">04</div>
+          <h3>Nền tảng học sâu</h3>
+          <p>ML, AI, System Design, Database — tất cả đều dựa trên DSA. Vững nền tảng mới học nhanh kiến thức mới.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">DSA<span class="accent">.</span></div>
+      <p>Cấu trúc dữ liệu & Giải thuật — Nền tảng của kỹ sư phần mềm</p>
+      <div class="footer-links">
+        <a href="#hero">Tổng quan</a>
+        <a href="#topics">Chủ đề</a>
+        <a href="#roadmap">Lộ trình</a>
+        <a href="#why">Tại sao</a>
+      </div>
+    </div>
+    <div class="nocopy">
+      <p>&copy; 2025 HCMUNRE-IT. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
