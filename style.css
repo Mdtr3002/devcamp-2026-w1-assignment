@@ -1,0 +1,328 @@
+:root {
+    --primary_color: #333333;
+    --secondary_color: #ffffff;
+    --light-gray: #aaaaaa;
+}
+
+body {
+    overflow-x: hidden;
+    /* hidden scrollbar */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+    font-family: monospace;
+    margin: 0;
+    padding: 0;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+.header-logo {
+    position: fixed;
+    top: 0;
+    left: 50px;
+    z-index: 1000;
+    margin: 0;
+}
+
+.header-logo img {
+    width: 55px;
+    height: 44px;
+    border-radius: 20%;
+    padding: 0;
+
+}
+
+.header-logo img:hover {
+    transform: scale(1.1); /* Zoom in effect */
+    transition: transform 0.3s; /* Smooth transition */
+}
+
+.typing-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    background-color: var(--light-gray);
+    text-align: center;
+
+}
+
+
+.typing-container1 {
+    margin-top: 20px;
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: var(--light-gray);
+}
+
+.typing-container1 p {
+    font-size: 20px;
+    color: #333;
+    font-family: monospace;
+}
+
+.typing-text {
+    overflow: hidden;
+    border-right: 2px solid orange;
+    white-space: nowrap;
+    /* Prevents the text from wrapping to the next line */
+    letter-spacing: 5px;
+    font-size: 25px;
+    font-family: monospace;
+    color: #333;
+    animation: typing 3.5s steps(30, end), blink-caret .75s step-end infinite;
+    margin-bottom: 20px;
+}
+
+@keyframes typing {
+    from {
+        width: 0
+    }
+
+    to {
+        width: 50%;
+    }
+}
+
+@keyframes blink-caret {
+
+    from,
+    to {
+        border-color: transparent
+    }
+
+    50% {
+        border-color: orange
+    }
+}
+
+.my-atropos {
+    width: 300px;
+    height: 350px;
+    margin: 50px auto;
+}
+
+.my-atropos img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.Introduction {
+    display: flex;
+    justify-content: space-between;
+    /* căn đều hai bên */
+    align-items: center;
+    /* căn trên cùng */
+    gap: 40px;
+    /* khoảng cách giữa hai bên */
+    padding: 20px 0 20px 0;
+    font-family: monospace;
+}
+
+.Introduction ul {
+    flex: 1;
+    /* chiếm không gian còn lại */
+    list-style: none;
+    /* loại bỏ dấu chấm đầu dòng */
+    margin: 0;
+}
+
+.Introduction ul li {
+    margin-bottom: 10px;
+    /* khoảng cách giữa các dòng */
+    font-size: 24px;
+}
+
+h2 {
+    color: var(--primary_color);
+    font-size: 36px;
+}
+
+.Introduction .atropos {
+    flex: 1;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.Introduction img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.navbar {
+    
+    display: flex;
+    position: sticky;
+    /* cố định khi cuộn */
+    width: 100%;
+    top: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--secondary_color);
+    padding: 0 0 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+.navbar a {
+    color: #333333;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    margin: 0 5px;
+    transition: color 0.3s, background-color 0.3s;
+    border-radius: 5px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--secondary_color);
+    background-color: var(--light-gray);
+}
+
+.marquee-content {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.marquee-content span {
+    font-size: 16px;
+    display: inline-block;
+    padding-left: 100%;
+    /* để nó chạy từ ngoài màn hình */
+    animation: marquee 10s linear infinite;
+    /* thời gian chạy, kiểu chạy, lặp vô hạn */
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+        /* bắt đầu từ vị trí ban đầu */
+    }
+
+    to {
+        transform: translateX(-100%);
+        /* di chuyển hết chiều rộng của phần tử */
+    }
+}
+
+.Skills {
+    padding: 20px;
+    font-family: monospace;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 cột 1 hàng */
+    gap: 20px;
+    /* khoảng cách giữa các ô */
+}
+
+.skill-btn {
+    background-color: var(--light-gray);
+    border: none;
+    color: var(--primary_color);
+    padding: 10px 20px;
+    margin: 0;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
+    height: 30vh;
+    width: 30vw;
+}
+
+.skill-btn:hover {
+    background-color: var(--primary_color);
+    color: var(--secondary_color);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+    /* Bóng đổ khi hover */
+}
+
+.projects {
+    padding: 20px;
+    font-family: monospace;
+    display: flex;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: wheat;
+    border-radius: 10px;
+    align-items: stretch;
+    text-align: center;
+}
+
+.project-card img {
+    width: 50%;
+    height: 50%;
+}
+
+footer {
+    text-align: center;
+    font-family: monospace;
+    padding: 20px 0;
+    background-color: var(--light-gray);
+}
+
+footer i:hover {
+    color: orange;
+    transition: color 0.5s;
+    transform: scale(2);
+}
+
+@media (max-width: 480px) {
+    
+    .typing-text {
+        font-size: 4.5vw;
+        /* tự co giãn */
+        letter-spacing: 1.5px;
+    }
+
+    @keyframes typing {
+        from {
+            width: 0
+        }
+
+        to {
+            width: 90vw;
+            /* mở rộng đủ để không tràn */
+        }
+    }
+
+    .Skills {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-btn {
+        width: 90vw;
+        height: auto;
+        padding: 20px;
+    }
+
+    .Introduction {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .my-atropos {
+        width: 70vw;
+        height: 85vw;
+    }
+}
