@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Portfolio Luan Nguyen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/atropos@2.0.2/atropos.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Icon for the browser tab -->
+    <link rel="icon" href="asset/img/logo.jpg" type="image/x-icon" />
+</head>
+
+<body>
+    
+    <header>
+        <div class="header-logo">
+            <a href="#Trangchu" class="logo-link" aria-label="Trang chủ">
+                <img src="asset/img/logo.jpg" alt="Logo Luan Nguyen">
+            </a>
+        </div>
+    </header>
+    <nav class="navbar">
+        <a href="#Trangchu" class="nav-link" id="trangchu-btn">Trang Chủ</a>
+        <a href="#Gioithieu" class="nav-link" id="gioithieu-btn">Giới Thiệu</a>
+        <a href="#Kynang" class="nav-link" id="kynang-btn">Kỹ Năng</a>
+        <a href="#Lienhe" class="nav-link" id="lienhe-btn">Liên Hệ</a>
+    </nav>
+
+    <div class="typing-container" id="Trangchu">
+        <h1 class="typing-text">
+            WELCOME TO PORTFOLIO LUAN NGUYEN
+        </h1>
+    </div>
+
+    <div class="typing-container1" >
+        <p data-aos="zoom-in" data-aos-duration="1500">
+            I'm Luan Nguyen, a passionate web developer with expertise
+            in creating dynamic and responsive websites. Welcome to my portfolio!
+        </p>
+    </div>
+
+    <section class="Introduction" id="Gioithieu" >
+        <h2>About Me</h2>
+        <ul data-aos="fade-right" data-aos-duration="1500">
+            <li><b>Full name:</b> Luan Nguyen</li>
+            <li><b>Birthday:</b> 2006</li>
+            <li><b>Location:</b> Ho Chi Minh City, Vietnam</li>
+            <li><b>Skills:</b> HTML, CSS, JavaScript, Python, SQL, Node.js</li>
+            <li><b>Education:</b> Ho Chi Minh University Natural Resources And Environment</li>
+            <li><b>Hobbies:</b> Coding, Reading, Traveling,...</li>
+        </ul>
+        <div class="atropos my-atropos">
+            <div class="atropos-scale">
+                <div class="atropos-rotate">
+                    <div class="atropos-inner" data-aos="fade-left" data-aos-duration="1500">
+                        <img src="asset/img/chandung.jpg" data-atropos-offset="-5" alt="Avatar Luan Nguyen">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="Skills" id="Kynang">
+        
+        <button class="skill-btn"><b>HTML</b>
+            <p>Có khả năng xây dựng được giao diện của HTML5</p>
+        </button>
+
+        <button class="skill-btn"><b>CSS</b>
+            <p>Có khả năng thiết kế giao diện web với CSS3</p>
+        </button>
+
+        <button class="skill-btn"><b>JavaScript</b>
+            <p>Có khả năng lập trình web động với JavaScript</p>
+        </button>
+
+        <button class="skill-btn"><b>Python</b>
+            <p>Có khả năng lập trình Python từ cơ bản đến nâng cao và khả năng huấn luyện mô hình AI</p>  
+        </button>
+
+        <button class="skill-btn"><b>SQL</b>
+            <p>Có khả năng quản trị cơ sở dữ liệu với SQL</p>
+        </button>
+
+        <button class="skill-btn"><b>Node.js</b>
+            <p>Có khả năng xây dựng ứng dụng web với Node.js</p>
+        </button>
+    </section>
+
+    <section class="project">
+        <h2> Dự Án Của Tôi </h2>
+        <div class="project-container">
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="1500">
+                <img src="asset/img/pic1.png" alt="Project 1">
+                <h3>Website Bán Hàng</h3>
+                <p>Một website bán hàng đơn giản sử dụng HTML, CSS và JavaScript.</p>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="1500">
+                <img src="asset/img/pic2.png" alt="Project 2">
+                <h3>Ứng Dụng Quản Lý Công Việc</h3>
+                <p>Một ứng dụng quản lý công việc sử dụng Node.js và Express.</p>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-duration="1500">
+                <img src="asset/img/pic1.png" alt="Project 3">
+                <h3>Trang Web Cá Nhân</h3>
+                <p>Một trang web cá nhân để giới thiệu bản thân và kỹ năng.</p>
+            </div>
+        </div>
+    </section>
+    
+    <div class="marquee-content"><span>Uy tín - Chất lượng - Hợp lý</span></div>
+    <footer id="Lienhe">
+        <p>&copy; 2025 Luan Nguyen. All rights reserved.</p>
+        <i class='bx bxl-facebook-circle' ></i>
+        <i class='bx bxl-github' ></i>
+        <i class='bx bxl-linkedin-square' ></i>
+        <i class='bx bxl-instagram' ></i>
+    </footer>
+
+
+    <script src="https://unpkg.com/atropos@2.0.2/atropos.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
