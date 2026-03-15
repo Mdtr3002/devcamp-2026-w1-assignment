@@ -1,0 +1,30 @@
+header {
+    background-color: #F7E7CE;
+    text-align: center;
+    font-family: Copperplate;
+    font-size: x-large;
+    margin-bottom: 20px;
+    width: 100% ;
+    padding: 5px;
+    border-radius: 10px;
+}
+.boxes{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: auto;
+}
+.card {
+    flex: 1;
+    background-color: white;
+    text-align: center;
+    font-size: large;
+    color: #555; 
+    border-radius: 15px;
+    border: 1px solid #E3DAC9;
+    padding: auto;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+strong {
+    color: #8B8589;           
+}
