@@ -228,6 +228,22 @@ footer {
   border-top: 1px solid var(--primary-color);
 }
 
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.facebook {
+  display: inline-block;
+  animation: bounce 1s infinite;
+}
+
+
+
 /* Responsive */
 @media (max-width: 768px) {
   main {
